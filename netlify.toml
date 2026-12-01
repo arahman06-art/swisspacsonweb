@@ -2,6 +2,12 @@
   publish = "."
 
 [[redirects]]
+  from = "/*"
+  to = "https://www.radiologycheck.com/en/cloud-services"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "https://www.swisspacsonweb.com/*"
   to = "https://swisspacsonweb.com/:splat"
   status = 301
